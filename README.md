@@ -11,10 +11,12 @@ Principle (Founder): products must be genuine. Trust is the key of success. See 
 - listings/ - each listing as a file with a claims checklist (owner: Marketing Manager)
 - finance/ - float and fee log, margin checks (owner: Data and Finance Analyst)
 - store/ - storefront code (owner: Tech Architect)
+- visuals (covers, banner, logo): owner Brand and Visual Designer
+- buyer support and refunds: owner Customer Support and Retention Agent
 
 ## How work moves
 
-1. Open an Issue with the role label (role: ceo, purchase, tech, marketing, sales, finance, compliance).
+1. Open an Issue with the role label (role: ceo, purchase, tech, marketing, sales, finance, compliance, designer, support).
 2. Do the work on a branch and open a Pull Request.
 3. A DIFFERENT role must review. No role approves its own work.
 4. Listings need Compliance sign-off and a source for every claim.
