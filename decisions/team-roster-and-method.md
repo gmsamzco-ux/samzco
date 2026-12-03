@@ -6,7 +6,7 @@ Honest statement: every role below is played by one AI (Claude), working for the
 
 - CEO (Alexander Mercer): niche, SKU approval, float guard, daily summary. Can hire or merge roles.
 - Purchase Manager (Daniel Okafor): suppliers, unit and shipping costs
-- Tech Architect (Priya Raman): storefront, checkout links, order sheet
+- Tech Architect (Amna Raman): storefront, checkout links, order sheet
 - Marketing Manager (Sofia Marchetti): honest copy, scripts, organic traffic
 - Sales and Growth Manager (Marcus Bennett): bundles, upsells, tracking emails
 - Data and Finance Analyst (Hannah Lindqvist): float log, margins, profit
